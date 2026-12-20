@@ -15,8 +15,11 @@ Bilingual System Engineer based in Nagoya, Japan, building DX, internal business
 React · React Native · TypeScript · JavaScript · Node.js · Express · MySQL · MongoDB · REST APIs · WebSockets · Google Cloud · Docker
 
 ## Featured work
+- [Doctor Appointment Management System](https://github.com/Developer2925/AppointmentMS)
+- [Task Manager](https://github.com/Developer2925/my-task-manager)
+- [JJDA RAG LLM](https://github.com/Developer2925/jjda-rag-llm)
+- [DotMe](https://github.com/Developer2925/dotme)
 - Portfolio: https://omdhakulkar.vercel.app
-- Appointment Management System: https://github.com/Developer2925/AppointmentMS
 - LinkedIn: https://www.linkedin.com/in/om-dhakulkar
 
 ## Interests
