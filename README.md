@@ -34,6 +34,7 @@ React · React Native · TypeScript · JavaScript · Node.js · Express · MySQL
 - [Task Manager](https://github.com/Developer2925/my-task-manager)
 - [JJDA RAG LLM](https://github.com/Developer2925/jjda-rag-llm)
 - [DotMe](https://github.com/Developer2925/dotme)
+- [Git Ladder](https://github.com/Developer2925/git_ladder)
 - Portfolio: https://omdhakulkar.vercel.app
 - LinkedIn: https://www.linkedin.com/in/om-dhakulkar
 
