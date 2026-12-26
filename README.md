@@ -9,8 +9,8 @@ Bilingual System Engineer based in Nagoya, Japan, building DX, internal business
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Developer2925&show_icons=true&theme=tokyonight&hide_border=true" alt="Om Dhakulkar GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Developer2925&layout=compact&theme=tokyonight&hide_border=true" alt="Om Dhakulkar top languages" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Developer2925&show_icons=true&theme=tokyonight&hide_border=true" alt="Om Dhakulkar GitHub stats" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Developer2925&layout=compact&theme=tokyonight&hide_border=true" alt="Om Dhakulkar top languages" height="165" />
 </p>
 
 <p align="center">
